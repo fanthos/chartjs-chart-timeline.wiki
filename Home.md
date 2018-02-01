@@ -7,10 +7,10 @@ Welcome to the chartjs-chart-timeline wiki!
 ```javascript
 "type": "timeline",
 "options": {
-    colorFunction: function() {
+    "colorFunction": function() {
         return Color('black');
     },
-    showText: true,
+    "showText": true,
 },
 "data": {
     "labels": [

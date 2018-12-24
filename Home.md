@@ -3,6 +3,9 @@ Welcome to the chartjs-chart-timeline wiki!
 `options.colorFunction(data)` Return `Color()` object using input `data`.
 `options.showText` When true, the chart will draw text on the timeline bar.
 
+# Example
+https://jsfiddle.net/fanthos/8vrme4bt/
+
 # Usage
 ```javascript
 "type": "timeline",
